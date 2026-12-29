@@ -1,0 +1,35 @@
+name: Build Windows EXE
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+      - name: Prepare assets
+        run: |
+          python make_assets.py
+          Invoke-WebRequest -Uri "https://github.com/google/fonts/raw/main/ofl/cairo/Cairo%5Bslnt%2Cwght%5D.ttf" -OutFile "assets/Cairo.ttf"
+      - name: Build EXE
+        run: >
+          pyinstaller --onefile --windowed --name Tabassur
+          --icon assets/icon.ico
+          --add-data "data;data"
+          --add-data "assets;assets"
+          main.py
+      - name: Upload EXE
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tabassur-Windows
+          path: dist/Tabassur.exe

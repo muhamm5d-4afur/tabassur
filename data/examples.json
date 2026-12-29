@@ -1,0 +1,32 @@
+[
+ {
+  "title": "رسالة بنك مزيفة",
+  "mode": "message",
+  "text": "تنبيه عاجل من إدارة البنك: سيتم إغلاق حسابك خلال 24 ساعة بسبب نشاط مشبوه. أدخل كلمة السر ورمز التحقق الآن عبر الرابط http://shamcash-secure-login.xyz/verify"
+ },
+ {
+  "title": "رسالة جائزة",
+  "mode": "message",
+  "text": "مبروك! لقد ربحت جائزة نقدية، تم اختيارك من بين آلاف المشتركين. ادفع رسوم الاستلام وحوّل المبلغ عبر الرابط bit.ly/win-prize-now قبل انتهاء اليوم"
+ },
+ {
+  "title": "رسالة طرد",
+  "mode": "message",
+  "text": "طردك محجوز في المستودع وتحتاج دفع رسوم توصيل بسيطة. أكّد عنوانك وادفع الآن: http://dhl-parcel-fee.top/pay"
+ },
+ {
+  "title": "رسالة عادية",
+  "mode": "message",
+  "text": "أهلا محمد، اجتماع الفريق تأجل إلى يوم الخميس الساعة العاشرة. هل يمكنك إرسال ملخص الدرس عندما تنتهي؟ شكرا لك"
+ },
+ {
+  "title": "مثال تركي",
+  "mode": "message",
+  "text": "Bankanızdan acil bildirim: hesabınız 24 saat içinde kapatılacak. Şifrenizi ve doğrulama kodunu hemen girin: http://ziraat-guvenli-giris.xyz"
+ },
+ {
+  "title": "مثال إنجليزي",
+  "mode": "message",
+  "text": "Urgent: your PayPal account will be closed within 24 hours. Verify your password and card number immediately at http://paypal-secure-check.click/login"
+ }
+]
